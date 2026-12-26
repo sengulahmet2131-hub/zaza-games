@@ -16,6 +16,7 @@
 <ul>
 <li>Paran ve ayarların telefonunda durur.</li>
 <li>Ortak sohbete girmek isteğe bağlıdır. Girersen profilin ve mesajların internette saklanır, sohbettekiler görür.</li>
+<li>Sesli konuşma da isteğe bağlıdır. Mikrofon sen basmadan açılmaz, konuşmaları kaydetmeyiz.</li>
 <li>Google ile girersen adını ve hesap numaranı kullanırız. E-postan yalnızca sohbet girişinde kaydedilir, kimseye gösterilmez.</li>
 <li>Reklam ve reklam takibi yok. Bilgilerini satmayız.</li>
 </ul>
@@ -51,8 +52,19 @@
 </ul>
 <p>Bilgiler Google'ın Firebase hizmetinde durur. Mesajlar ve profiller Belçika'daki sunucudadır, giriş bilgileri Amerika'da da işlenebilir. Bağlanırken Google, IP adresini görür. Her oyunun ayrı sohbeti vardır; maç bitince ekranından kalkar. Ortak sohbetin mesajları 7 günden, oyun sohbetlerinin mesajları 1 günden eski olunca, sohbet kullanıldıkça internetten silinir. Şikayetler yönetici sonuçlandırınca silinir. Sohbete telefon, adres, okul gibi özel bilgilerini yazma. Google'ın işlemleri için: <a href="https://firebase.google.com/support/privacy?hl=tr">Firebase gizlilik bilgileri</a>.</p>
 
+<h2>Sesli konuşma</h2>
+<p>Oyunlardaki mikrofon düğmesi baştan kapalıdır. Sen basınca telefonun mikrofon izni ister, sonra o oyunun ses odasına girersin.</p>
+<ul>
+<li>Sesini, o sırada aynı oyunda mikrofonu açık olan herkes duyar. Oyuncu adın ve konuştuğun da onlara görünür.</li>
+<li>Düğmeye yeniden basınca, maç bitince ya da uygulamadan çıkınca mikrofon kapanır.</li>
+<li>Sesi Unity'nin Vivox hizmeti taşır. Bunun için sesin, oyuncu adın, sohbet numaran ve rastgele verilen bir ses numarası Unity'ye gider. Unity bağlanırken IP adresini ve cihazınla ilgili teknik bilgileri de alır.</li>
+<li>Biz konuşmaları kaydetmeyiz, yazıya dökmeyiz ve dinlemeyiz.</li>
+<li>Engellediğin kişinin sesini duymazsın.</li>
+</ul>
+<p>Konuşurken telefon, adres, okul gibi özel bilgilerini söyleme. Unity'nin işlemleri için: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Oyuncu Gizlilik Politikası</a>.</p>
+
 <h2>Kullanmadıklarımız</h2>
-<p>Uygulama mikrofonuna, kamerana, konumuna, rehberine ve dosyalarına erişmez. Android'in uygulama bilgisinde parmak izi izni görünebilir. Bu izin Google giriş parçasıyla gelir; parmak izi bilgin uygulamaya verilmez.</p>
+<p>Uygulama kamerana, konumuna, rehberine ve dosyalarına erişmez. Android'in uygulama bilgisinde parmak izi izni görünebilir. Bu izin Google giriş parçasıyla gelir; parmak izi bilgin uygulamaya verilmez.</p>
 
 <h2>Bildirimler</h2>
 <p>Günlük hediye hatırlatması baştan kapalıdır, istersen ayarlardan açarsın. Hatırlatmayı telefonun kendisi gösterir, bunun için bize bilgi gönderilmez.</p>
@@ -62,7 +74,7 @@
 
 <h2>Bilgilerini silmek</h2>
 <ul>
-<li>Uygulamada <strong>Ayarlar &gt; Hesap &gt; Hesabımı sil</strong> düğmesi adını, paranı ve ayarlarını telefondan, sohbet profilini, mesajlarını ve sohbet girişini internetten siler. Bunun için internete bağlı olman gerekir.</li>
+<li>Uygulamada <strong>Ayarlar &gt; Hesap &gt; Hesabımı sil</strong> düğmesi adını, paranı ve ayarlarını telefondan, sohbet profilini, mesajlarını, sohbet girişini ve ses numaranı internetten siler. Bunun için internete bağlı olman gerekir.</li>
 <li>Kendi mesajına basıp yalnızca o mesajı da silebilirsin.</li>
 <li>Uygulamayı kaldırmak telefondaki bütün oyun bilgilerini siler, internetteki sohbet bilgilerini silmez. Onları silmek için önce yukarıdaki düğmeyi kullan ya da bize yaz.</li>
 <li>Google bağlantısını <a href="https://myaccount.google.com/connections">Google hesabındaki bağlantılar</a> sayfasından kaldırabilirsin.</li>
@@ -85,9 +97,10 @@
 <li><strong>Stored on your device:</strong> player profile, in-game points, daily gift date, settings, your Google account ID if you sign in with Google, and your chat sign-in key and block list if you use the chat. If Android backup is on, it may be included in your own Google backup, which we cannot access.</li>
 <li><strong>Google sign-in (optional):</strong> Google gives the app your name, account ID, email address and profile picture link. We use only your name, to suggest a player name, and your account ID, to recognise your account on the same device. If you do not join the chat, we do not store your email or picture. We do not use Google user data for advertising.</li>
 <li><strong>Public chat (optional):</strong> if you accept the chat rules and join, your player name, avatar, equipped frame, badges and message bubble, cover, bio, win count, days played, messages, active status and the game you are playing at that moment are stored online and visible to all chat users. Your Google account ID, name, email and picture link are stored by Google Firebase Authentication to identify you and are not shown to anyone. Reports contain the reported name, message and the reporter's chat ID. Messages and profiles are kept in Google Firebase in Belgium; sign-in data may also be processed in the United States. Google sees your IP address when you connect. Each game has its own chat, which leaves your screen when the match ends. Public chat messages older than 7 days and game chat messages older than 1 day are deleted from the server as the chat is used. See <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</li>
-<li><strong>Not used:</strong> microphone, camera, location, contacts, files, ads or ad tracking.</li>
+<li><strong>Voice chat (optional):</strong> the microphone is off until you tap the microphone button and grant permission. Your voice is heard by everyone who has the microphone on in the same game at that moment, and they see your player name. It turns off when you tap again, when the match ends or when you leave the app. Voice is carried by Unity's Vivox service, which receives your voice, player name, chat ID, a random voice ID, IP address and technical device data. We do not record, transcribe or listen to conversations. You do not hear people you have blocked.</li>
+<li><strong>Not used:</strong> camera, location, contacts, files, ads or ad tracking.</li>
 <li><strong>Unity:</strong> the app is made with Unity. We turned off its diagnostics and hardware statistics. Unity may still receive limited technical data such as device model and IP address. See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity player privacy policy</a>.</li>
-<li><strong>Deletion:</strong> use Ayarlar &gt; Hesap &gt; Hesabımı sil (Settings &gt; Account &gt; Delete my account) in the app. This also deletes your chat profile, messages and chat sign-in online. Report and ban records may be kept to protect the chat. Uninstalling removes only the data on your device. You can remove the Google connection in <a href="https://myaccount.google.com/connections">your Google account</a>.</li>
+<li><strong>Deletion:</strong> use Ayarlar &gt; Hesap &gt; Hesabımı sil (Settings &gt; Account &gt; Delete my account) in the app. This also deletes your chat profile, messages, chat sign-in and voice ID online. Report and ban records may be kept to protect the chat. Uninstalling removes only the data on your device. You can remove the Google connection in <a href="https://myaccount.google.com/connections">your Google account</a>.</li>
 <li><strong>Notifications:</strong> the daily gift reminder is off unless you turn it on. It is created on your device and sends us no data.</li>
 <li><strong>Age:</strong> the app is for people aged 13 and over.</li>
 </ul>
